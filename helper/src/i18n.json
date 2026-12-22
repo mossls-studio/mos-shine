@@ -1,0 +1,81 @@
+{
+  "category": {
+    "zh": "MOS 光效",
+    "en": "MOS Light"
+  },
+  "name": {
+    "zh": "mos_射光",
+    "en": "mos_shine"
+  },
+  "description": {
+    "zh": "体积放射光束 / 丁达尔射线插件：支持亮度、透明通道、RGB 与明度源提取及软膝阈值，多遍几何径向积分消除带状伪影，周期极坐标闪烁噪声、三色坡与预设着色、混合模式与自动边界扩展。",
+    "en": "Volumetric radial light rays effect: supports Luminance/Alpha/RGB/Lightness extraction with soft-knee threshold, exact multi-pass geometric radial integration with interleaved jitter, seamless polar shimmer noise, 1-color/3-color/preset colorize ramps, transfer modes, and automatic canvas padding."
+  },
+  "groups": {
+    "源提取": { "zh": "源提取", "en": "Source Extraction" },
+    "射线与闪烁": { "zh": "射线与闪烁", "en": "Rays & Shimmer" },
+    "着色": { "zh": "着色", "en": "Colorize" },
+    "合成与输出": { "zh": "合成与输出", "en": "Composite & Output" }
+  },
+  "params": {
+    "source_point": { "name": { "zh": "光源中心", "en": "Source Point" } },
+    "ray_length": { "name": { "zh": "射线长度 %", "en": "Ray Length %" } },
+    "boost_light": { "name": { "zh": "光束增强", "en": "Boost Light" } },
+    "shine_opacity": { "name": { "zh": "射线不透明度 %", "en": "Shine Opacity %" } },
+
+    "source_channel": {
+      "name": { "zh": "源通道", "en": "Source Channel" },
+      "options": {
+        "zh": ["亮度 (Luminance)", "透明通道 (Alpha)", "RGB 色彩", "明度 (Lightness)"],
+        "en": ["Luminance", "Alpha", "RGB", "Lightness"]
+      }
+    },
+    "threshold": { "name": { "zh": "提取阈值 %", "en": "Threshold %" } },
+    "threshold_softness": { "name": { "zh": "阈值柔化 %", "en": "Threshold Softness %" } },
+
+    "ray_falloff": { "name": { "zh": "射线衰减", "en": "Ray Falloff" } },
+    "samples": { "name": { "zh": "采样精度", "en": "Samples" } },
+    "shimmer_amount": { "name": { "zh": "闪烁强度 %", "en": "Shimmer Amount %" } },
+    "shimmer_speed": { "name": { "zh": "闪烁速度", "en": "Shimmer Speed" } },
+    "shimmer_detail": { "name": { "zh": "闪烁细节 %", "en": "Shimmer Detail %" } },
+    "shimmer_phase": { "name": { "zh": "闪烁相位", "en": "Shimmer Phase" } },
+
+    "colorize_mode": {
+      "name": { "zh": "着色模式", "en": "Colorize Mode" },
+      "options": {
+        "zh": [
+          "无 (原色)",
+          "单色着色 (1-Color)",
+          "三色渐变 (3-Color)",
+          "预设: 闪电 (Electric)",
+          "预设: 火焰 (Fire)",
+          "预设: 日落 (Sunset)",
+          "预设: 青蓝 (Cyan)"
+        ],
+        "en": [
+          "None (Original)",
+          "1-Color Tint",
+          "3-Color (H-M-S)",
+          "Preset: Electric",
+          "Preset: Fire",
+          "Preset: Sunset",
+          "Preset: Cyan"
+        ]
+      }
+    },
+    "color_highlights": { "name": { "zh": "高光颜色", "en": "Highlights Color" } },
+    "color_midtones": { "name": { "zh": "中间调颜色", "en": "Midtones Color" } },
+    "color_shadows": { "name": { "zh": "阴影颜色", "en": "Shadows Color" } },
+    "color_gamma": { "name": { "zh": "色阶伽马", "en": "Color Gamma" } },
+
+    "transfer_mode": {
+      "name": { "zh": "混合模式", "en": "Transfer Mode" },
+      "options": {
+        "zh": ["相加 (Add)", "滤色 (Screen)", "正常 (Normal)"],
+        "en": ["Add", "Screen", "Normal"]
+      }
+    },
+    "rays_only": { "name": { "zh": "仅显示射线", "en": "Rays Only" } },
+    "mix": { "name": { "zh": "总体混合 %", "en": "Mix %" } }
+  }
+}
